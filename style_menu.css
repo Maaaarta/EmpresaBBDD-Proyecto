@@ -1,0 +1,45 @@
+body{
+    font-family:'Courier New', Courier, monospace;
+    background-image: url("IMG/f2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin:0;
+    min-height:100vh;
+}
+
+.menu-container{
+    width: 60%;
+    margin: 80px auto;
+    background: rgba(255,255,255,0.75); /* transparente */
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* Titulo del menú */
+
+.menu-container h1{
+    color:#cc0066;
+    margin-bottom: 30px;
+}
+
+/* Botones de menú */
+
+.menu-button{
+    display: inline-block;
+    margin: 10px;
+    padding: 15px 25px;
+    background: #ff99cc;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 12px;
+    transition: 0.3s;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.menu-button:hover{
+    background: #ff66b3;
+    box-shadow: 0 6px 8px rgba(0,0,0,0.3);
+}

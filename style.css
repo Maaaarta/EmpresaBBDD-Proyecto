@@ -1,0 +1,144 @@
+body{
+    font-family:'Courier New', Courier, monospace;
+    background-image: url("IMG/f2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height:100vh;
+    margin:0;
+}
+
+/* contenedor transparente */
+
+.container{
+    width:80%;
+    margin:60px auto;
+    background: rgba(255,255,255,0.75);
+    padding:30px;
+    border-radius:15px;
+}
+
+/* titulo tabla */
+
+h1{
+    text-align:center;
+    color:#cc0066;
+}
+
+/* tabla */
+
+table{
+    width:100%;
+    border-collapse:separate;
+    border-spacing:0;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+/* campos */
+
+th{
+    background:#ff99cc;
+    color:white;
+    padding:12px;
+    border:2px solid white;
+}
+
+/* celdas */
+
+td{
+    padding:12px;
+    text-align:center;
+    border:2px solid white;
+}
+
+/* hover filas */
+
+tr:hover{
+    background:#ffe6f2;
+}
+
+/* botones */
+
+.btn{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    width:35px;
+    height:35px;
+    border-radius:8px;
+    margin:0 5px;
+    transition:0.3s;
+}
+
+.btn img{
+    width:18px;
+}
+
+/* editar */
+
+.btn-edit{
+    background:#ffb3d9;
+}
+
+.btn-edit:hover{
+    background:#ff66b3;
+}
+
+/* borrar */
+
+.btn-delete{
+    background:#ff8080;
+}
+
+.btn-delete:hover{
+    background:#ff3333;
+}
+/*boton volver inicio*/
+.tornar_inici {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #ff99cc;     
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 12px;
+    transition: 0.3s;
+    border: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+
+}
+
+.tornar_inici:hover {
+    background: #ff66b3; 
+}
+
+
+/*añadir*/
+.add-container {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 15px;
+}
+
+.btn-add {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: #e646a3;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.btn-add:hover {
+    background: #811152;
+}
+
